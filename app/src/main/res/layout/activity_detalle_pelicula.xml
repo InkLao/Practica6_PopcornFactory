@@ -6,40 +6,67 @@
     android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/black"
     tools:context=".DetallePelicula">
+
+    <ImageView
+        android:id="@+id/iv_pelicula_imagen"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_gravity="center"
+        android:scaleType="fitXY"/>
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical">
-
-        <ImageView
-            android:id="@+id/iv_pelicula_imagen"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_gravity="center"
-            android:src="@drawable/bones"/>
-
+        android:layout_height="60dp"
+        android:orientation="horizontal">
         <TextView
             android:id="@+id/tv_nombre_pelicula"
-            android:layout_width="match_parent"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="BONES"
-            android:textSize="20sp"
+            android:textColor="@color/mustard"
+            android:textSize="25sp"
+            android:fontFamily="sans-serif-black"
+            android:text="Título Película"
+            android:layout_marginStart="10dp"
             android:gravity="center"/>
-
-        <TextView
-            android:id="@+id/tv_pelicula_desc"
+        <View
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do"
-            android:textSize="20sp"/>
+            android:layout_height="2dp"
+            android:background="@color/mustard"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginTop="33dp"
+            android:layout_gravity="top"
+            />
+
+
     </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_pelicula_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do"
+        android:textSize="20sp"/>
 
     <Button
         android:id="@+id/buyTickets"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Button" />
+        android:layout_gravity="center"
+        android:background="@drawable/round_button"
+        android:textColor="@color/black"
+        android:paddingHorizontal="@dimen/paddingButton"
+        android:layout_marginTop="10dp"
+        android:text="Buy my ticket!" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/lightgray"
+        android:textStyle="italic"
+        android:textAlignment="center"
+        android:layout_marginTop="7dp"
+        android:id="@+id/seatsLeft"/>
 
 </LinearLayout>

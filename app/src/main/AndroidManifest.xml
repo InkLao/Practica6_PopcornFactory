@@ -12,8 +12,14 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Practica6_PopcornFactory">
         <activity
+            android:name=".SeatSelection"
+            android:exported="false" />
+        <activity
             android:name=".DetallePelicula"
             android:exported="false" />
+
+        <activity android:name=".CatalogActivity" android:exported="false"/>
+
         <activity
             android:name=".MainActivity"
             android:exported="true">
